@@ -13,6 +13,13 @@
 
 ---
 
+### Recent work
+
+- **Portfolio reporting.** I built a pipeline that extracts figures from fund managers’ statements. Reviewers can trace a figure to its original PDF page or spreadsheet cell before approving it.
+- **Conversation memory.** I tested whether a prototype could answer questions from conversation notes, cite the supporting passage, and flag ambiguity when two contacts share a name.
+- **Codebase walkthroughs.** I built a tool that turns a Git commit into an interview about design decisions. One AI agent asks follow-up questions, and another answers from a brief based on that version’s code and documentation.
+- **Appointment alerts.** My monitor checks several offices for appointments on or before a chosen date and skips repeat alerts while a slot stays open.
+
 <table>
 <tr><td valign="top" width="55%">
 
