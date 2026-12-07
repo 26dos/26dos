@@ -2,7 +2,7 @@
 
 ### `Mo` - ML/data pipeline engineer
 
-> I build ingestion systems, feature pipelines, retrieval infrastructure, and LLM agent evaluation tools for messy real-world domains.
+> I build ML data pipelines, distributed retrieval systems, and tools for running and evaluating AI agents.
 
 
 [![Coffee](https://img.shields.io/badge/Powered_by-Coffee-6F4E37?style=flat-square&logo=buymeacoffee&logoColor=white)](#)
@@ -18,22 +18,16 @@
 
 ### About
 
-I work on practical data and ML systems: pulling noisy signals from fragmented 
-sources, shaping them into queryable datasets, and building evaluation loops
-that make model behavior easier to inspect.
+I build datasets from transaction logs and monitoring tools for industrial
+telemetry. In my agent projects, a reviewer can trace a risk report back to
+its tool calls, see which intake questions a caller declined, or check who
+authorized a payment.
 
-Most of my public work sits in domains where the data is awkward: transaction
-streams, retrieval networks, industrial telemetry, and tool-using agents. The
-domain changes; the engineering pattern is consistent: ingestion, validation,
-feature extraction, structured storage, and reproducible evaluation.
+### Engineering focus
 
-### Currently
-
-- Building labeled datasets and classifiers from high-volume event streams
-- Designing LLM agent evaluation harnesses with structured outputs and scoring
-- Developing evaluation harnesses that gate prompt and model changes
-- Translating production-ish systems into reusable research and engineering artifacts
-
+- Building labeled datasets from transaction streams and training classifiers on them
+- Scoring agent reports against labeled cases and reviewing the tool calls behind each result
+- Verifying partial reads from distributed storage with cached Merkle proofs
 
 ### Open to
 
@@ -54,6 +48,8 @@ Collaborations on:
 ![PyArrow](https://img.shields.io/badge/-PyArrow-4B8BBE?style=flat-square)
 ![Pydantic](https://img.shields.io/badge/-Pydantic-E92063?style=flat-square)
 ![Anthropic](https://img.shields.io/badge/-Anthropic-D97757?style=flat-square)
+![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Twilio](https://img.shields.io/badge/-Twilio-F22F46?style=flat-square&logo=twilio&logoColor=white)
 ![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
@@ -73,17 +69,22 @@ Collaborations on:
 
 | Repo | Why it matters |
 |------|------|
+| [`AryaHack-Patient-Intake`](https://github.com/26dos/AryaHack-Patient-Intake) | Hackathon prototype that uses Twilio and Gemini to turn a pre-visit phone call into a structured mock patient chart |
+| [`agent-payment-workflows`](https://github.com/26dos/agent-payment-workflows) | Sandbox for tracing a paid agent task from its spending mandate and price quote through escrow and dispute resolution |
 | [`defi-risk-reasoner`](https://github.com/26dos/defi-risk-reasoner) | Tool-using LLM agent with structured risk reports, labeled eval cases, and scoring scripts |
 | [`mev-pattern-miner`](https://github.com/26dos/mev-pattern-miner) | Event-stream mining pipeline that builds labeled parquet datasets and trains classifiers |
 | [`token-risk-feature-store`](https://github.com/26dos/token-risk-feature-store) | Multi-source feature pipeline for token-level risk signals and offline analysis |
 | [`industrial-telemetry-ingestion`](https://github.com/26dos/industrial-telemetry-ingestion) | Industrial telemetry ingestion and monitoring system using MQTT, Modbus, IEC 104, Express, and Vue |
 | [`distributed-retrieval-pipeline`](https://github.com/26dos/distributed-retrieval-pipeline) | Distributed retrieval pipeline with schedulers, resolvers, workers, retries, and result aggregation |
+| [`verified-retrieval-cache`](https://github.com/26dos/verified-retrieval-cache) | Caches Merkle proofs so clients can verify a byte range without downloading the full object again |
 | [`verifiable-agent-memory`](https://github.com/26dos/verifiable-agent-memory) | Verifiable trace registry for AI agent decisions, with contracts plus a Python SDK |
 
 ### Demo gallery
 
 | Repo | Demo artifact |
 |------|------|
+| [`AryaHack-Patient-Intake`](https://github.com/26dos/AryaHack-Patient-Intake#demo) | Front-desk dashboard screenshots showing call progress, captured fields, and missing intake details |
+| [`agent-payment-workflows`](https://github.com/26dos/agent-payment-workflows/blob/master/docs/demo-walkthrough.md) | Desktop and mobile views of spending limits, escrow state, and the task event log |
 | [`industrial-telemetry-ingestion`](https://github.com/26dos/industrial-telemetry-ingestion/blob/main/docs/demo-walkthrough.md) | MQTT/Modbus/IEC 104 telemetry flow, entity graph, and sample payload |
 | [`defi-risk-reasoner`](https://github.com/26dos/defi-risk-reasoner/blob/main/docs/demo-walkthrough.md) | Tool-using LLM agent eval sequence, scoring flow, and sample metrics |
 | [`mev-pattern-miner`](https://github.com/26dos/mev-pattern-miner/blob/main/docs/demo-walkthrough.md) | Blocks-to-parquet-to-classifier pipeline and detector metrics |
