@@ -19,14 +19,13 @@
 ### About
 
 I build datasets from transaction logs and monitoring tools for industrial
-telemetry. In my agent projects, a reviewer can trace a risk report back to
-its tool calls, see which intake questions a caller declined, or check who
-authorized a payment.
+telemetry. I like systems that can show me the spreadsheet cell behind a
+reported figure or the change that triggered an alert.
 
 ### Engineering focus
 
 - Building labeled datasets from transaction streams and training classifiers on them
-- Scoring agent reports against labeled cases and reviewing the tool calls behind each result
+- Scoring agent answers against labeled cases and tracing claims to tool output, source code, or conversation notes
 - Verifying partial reads from distributed storage with cached Merkle proofs
 
 ### Open to
